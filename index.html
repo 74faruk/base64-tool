@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Base64-Encoder/Decoder</title>
+<meta name="description" content="Text zu Base64 kodieren und umgekehrt dekodieren, live in beide Richtungen.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔤</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>🔤 Base64-Encoder/Decoder</h1>
+      <p class="subtitle">Text ↔ Base64, live und in beide Richtungen.</p>
+    </header>
+
+    <section class="panel">
+      <label for="textInput">Text</label>
+      <textarea id="textInput" rows="4" placeholder="Text hier eingeben …">Hallo Welt!</textarea>
+    </section>
+
+    <div class="swap-row">
+      <button class="swap-btn" id="swapBtn" title="Richtung tauschen">⇅</button>
+    </div>
+
+    <section class="panel">
+      <label for="base64Input">Base64</label>
+      <textarea id="base64Input" rows="4" placeholder="Base64 hier eingeben …"></textarea>
+    </section>
+
+    <p class="status" id="statusText"></p>
+
+    <footer class="app-footer">
+      <a href="https://74faruk.github.io" target="_blank" rel="noopener">← Zurück zum Portfolio</a>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
